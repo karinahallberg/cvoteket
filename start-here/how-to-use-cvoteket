@@ -1,0 +1,36 @@
+# How to use CVoteket
+
+CVoteket is a community-built resource to help make job applications clearer for hiring software and the people reviewing them. It cannot guarantee that an application will pass a particular system or lead to an interview.
+
+## Start here
+
+1. **Read the limits and privacy guidance.** See [what ATS and AI checks can and cannot tell you](what-ats-and-ai-checks-can-and-cannot-tell-you.md) and [privacy-first use](privacy-first-use.md).
+2. **Choose the resource that fits your need.** Browse **[ADD LINKS TO GUIDES, TEMPLATES, AND EXAMPLES]**.
+3. **Use the core application review.** Start with **[ADD LINK TO CORE TEMPLATE]**.
+4. **Choose optional checks.** Use the ATS readability section, AI-assisted review section, or both: **[ADD LINKS TO OPTIONAL CHECKLISTS]**.
+5. **Review the result yourself.** Treat automated flags as prompts to check, not as a verdict.
+
+## A simple workflow
+
+- Find the requirements in the job advert and separate essentials from preferences.
+- Tailor your application truthfully to the role.
+- Check that your document is readable and that key experience is easy to find.
+- Run any available local checks using the instructions in **[ADD LINK TO CHECKS GUIDE]**.
+- Fix issues that make the application unclear; keep anything that reflects your actual experience.
+- Submit through the employer's application process and follow its file-format instructions.
+
+## What CVoteket checks
+
+**[Describe the checks available in this repository, such as text extraction, expected section headings, or document readability. Link to the relevant tools and supported formats.]**
+
+CVoteket does not know the employer's ATS configuration, hidden screening rules, or how a recruiter will assess an application.
+
+## Contribute or ask for help
+
+You can suggest an improvement, report unclear guidance, contribute a fictional example, or **[ADD LINK TO CONTRIBUTING GUIDANCE]**. Do not post real CVs or personal details in public project spaces. See [privacy-first use](privacy-first-use.md).
+
+## Page maintenance
+
+- Maintainer: **[ADD ROLE OR PROJECT CONTACT]**
+- Last reviewed: **[ADD DATE]**
+- Related resources: **[ADD LINKS]**
